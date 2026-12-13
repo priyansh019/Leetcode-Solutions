@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     string finalString(string s) {
@@ -11,7 +10,6 @@ public:
                 ans.push_back(s[i]);
             }
         }
-
         return ans;
     }
 };
