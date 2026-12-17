@@ -7,6 +7,7 @@ public:
         for(int i=0; i<n; i++){
             ans[i+1]=ans[i]^encoded[i];
         }
+        
         return ans;
     }
 };
