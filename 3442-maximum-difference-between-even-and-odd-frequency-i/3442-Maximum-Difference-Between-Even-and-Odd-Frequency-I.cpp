@@ -7,6 +7,7 @@ public:
         }
         int maxOdd = 0;
         int minEven = INT_MAX;
+        
         for (int f : freq) {
             if (f == 0) continue;
             if (f % 2 == 1) {
