@@ -11,7 +11,6 @@ public:
             for(int j = i; j < n; j++) {
                 mini = min(mini, nums[j]);
                 maxi = max(maxi, nums[j]);
-
                 sum += maxi - mini;
             }
         }
