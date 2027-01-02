@@ -7,6 +7,7 @@ public:
                 ans.push_back(s[i] - '0');
             }
         }
+        
         sort(ans.begin(), ans.end());
         ans.erase(unique(ans.begin(), ans.end()), ans.end());
         if(ans.size() < 2){
